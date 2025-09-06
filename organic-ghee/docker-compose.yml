@@ -14,7 +14,7 @@ services:
 
   mongo:
     image: mongo:6.0
-    container_name: mongo-db
+    container_name: organic-ghee-mongo-db
     ports:
       - "27017:27017"
     volumes:
